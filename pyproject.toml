@@ -77,7 +77,7 @@ full = [
 # All workloads plus development dependencies
 full_dev = ["algoperf[full,dev]"]
 # Dependencies for developing the package
-dev = ["ruff==0.12.0", "pytest==8.3.3", "pre-commit==4.0.1"]
+dev = ["ruff==0.12.0", "pytest==9.0.3", "pre-commit==4.0.1"]
 
 wandb = ["wandb==0.19.6"]
 
@@ -86,12 +86,12 @@ criteo1tb = ["scikit-learn==1.5.2"]
 fastmri = ["h5py==3.12.0", "scikit-image==0.24.0"]
 ogbg = ["jraph==0.0.6.dev0", "scikit-learn==1.5.2"]
 librispeech_conformer = [
-  "sentencepiece==0.2.0",
+  "sentencepiece==0.2.1",
   "tensorflow-text==2.19.0",
   "pydub==0.25.1",
 ]
-wmt = ["sentencepiece==0.2.0", "tensorflow-text==2.19.0"]
-lm = ["transformers==4.26", "datasets==3.6.0"]
+wmt = ["sentencepiece==0.2.1", "tensorflow-text==2.19.0"]
+lm = ["transformers==5.10.1", "datasets==5.0.1"]
 
 # Frameworks
 jax_core_deps = [
@@ -99,7 +99,7 @@ jax_core_deps = [
   "optax==0.2.2",
   "chex==0.1.86",
   "ml_dtypes==0.5.1",
-  "protobuf==4.25.5",
+  "protobuf==5.29.6",
 ]
 jax_cpu = [
   "jax==0.7.0",
@@ -112,11 +112,11 @@ jax_gpu = [
 ]
 
 pytorch_cpu = [
-  "torch==2.9.0", 
+  "torch==2.13.0", 
   "torchvision==0.24.0"
 ]
 pytorch_gpu = [
-  "torch==2.9.0",
+  "torch==2.13.0",
   "torchvision==0.24.0",
 ] # Note: omit the cuda suffix and installing from the appropriate wheel will result in using locally installed CUDA.
 
